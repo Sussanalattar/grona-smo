@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gröna Små – Ekologisk barnmat</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ✅ STEG SENARE: Google Tag Manager (läggs in här, efter <head>) -->
+</head>
+
+<body>
+  <!-- ✅ STEG SENARE: Google Tag Manager (noscript) (läggs in här, direkt efter <body>) -->
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Gröna Små">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Gröna Små</span>
+      </a>
+
+      <nav class="nav" aria-label="Huvudmeny">
+        <a class="nav-link" href="#produkter">Produkter</a>
+        <a class="nav-link" href="#om">Om oss</a>
+        <a class="nav-link" href="#kontakt">Kontakt</a>
+        <button id="btnTheme" class="btn btn-ghost" type="button" aria-label="Växla tema">
+          🌙
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="badge">Ekologiskt • Svenskt • Barnvänligt</p>
+          <h1>Ekologisk barnmat som gör vardagen lättare.</h1>
+          <p class="lead">
+            Fejkcase för skoluppgift: vi spårar klick, formulär och “köp”-knappar.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#produkter" data-track="cta_see_products">Se produkter</a>
+            <button class="btn btn-secondary" id="btnSubscribe" type="button" data-track="cta_subscribe">
+              Prenumerera
+            </button>
+          </div>
+
+          <div class="tiny">
+            <span class="dot"></span> Leverans inom 48h (påhittat)
+            <span class="sep">•</span>
+            <span class="dot"></span> 100% spårbart (påhittat)
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Exempelkort">
+          <div class="hero-card-top">
+            <h2>Dagens favorit</h2>
+            <p class="muted">Pumpa + Linsgryta (8m+)</p>
+          </div>
+
+          <div class="hero-card-mid">
+            <div class="pill">🥕 Utan tillsatt socker</div>
+            <div class="pill">🌿 Ekologiska råvaror</div>
+            <div class="pill">🍼 Mild smak</div>
+          </div>
+
+          <div class="hero-card-bottom">
+            <button class="btn btn-primary full" id="btnFakeBuy" type="button" data-track="fake_buy">
+              Lägg i varukorg
+            </button>
+            <p class="hint">Ingen riktig checkout. Vi använder knappen för mätning.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="produkter" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Populära produkter</h2>
+          <p class="muted">Klicka på korten – vi spårar “product_click”.</p>
+        </div>
+
+        <div class="grid" role="list">
+          <article class="card" role="listitem">
+            <button class="card-btn" type="button" data-product="Äpple & Havre" data-track="product_click">
+              <div class="card-emoji" aria-hidden="true">🍎</div>
+              <h3>Äpple & Havre</h3>
+              <p class="muted">Mild gröt för små magar.</p>
+              <div class="card-meta">
+                <span class="tag">6m+</span><span class="tag">EKO</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="card" role="listitem">
+            <button class="card-btn" type="button" data-product="Morot & Kyckling" data-track="product_click">
+              <div class="card-emoji" aria-hidden="true">🥕</div>
+              <h3>Morot & Kyckling</h3>
+              <p class="muted">Protein & grönsaker i perfekt mix.</p>
+              <div class="card-meta">
+                <span class="tag">8m+</span><span class="tag">EKO</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="card" role="listitem">
+            <button class="card-btn" type="button" data-product="Pasta & Tomat" data-track="product_click">
+              <div class="card-emoji" aria-hidden="true">🍝</div>
+              <h3>Pasta & Tomat</h3>
+              <p class="muted">Klassiker som barn gillar.</p>
+              <div class="card-meta">
+                <span class="tag">10m+</span><span class="tag">EKO</span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="om" class="section alt">
+      <div class="container about-grid">
+        <div>
+          <h2>Om Gröna Små</h2>
+          <p class="muted">
+            Fejkat varumärke för att öva GitHub + Netlify + GTM + GA4 + Looker Studio.
+          </p>
+
+          <ul class="bullets">
+            <li>✅ Spårar knappklick</li>
+            <li>✅ Spårar produktklick</li>
+            <li>✅ Spårar formulärskick</li>
+          </ul>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><div class="stat-num">3</div><div class="stat-label">Produkter</div></div>
+          <div class="stat"><div class="stat-num">0</div><div class="stat-label">Riktiga köp</div></div>
+          <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Fokus på data</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Kontakt</h2>
+          <p class="muted">Fyll i formuläret. Vi spårar “lead_submit”.</p>
+          <p class="tiny muted">Obs: skickar inte mejl – bara för spårning.</p>
+        </div>
+
+        <form id="leadForm" class="form" autocomplete="on">
+          <label>
+            Namn
+            <input name="name" type="text" placeholder="Skriv ditt namn" required />
+          </label>
+
+          <label>
+            E-post
+            <input name="email" type="email" placeholder="namn@email.com" required />
+          </label>
+
+          <label>
+            Vad vill du?
+            <select name="interest" required>
+              <option value="" selected disabled>Välj ett alternativ</option>
+              <option value="prenumeration">Prenumeration</option>
+              <option value="provpaket">Provpaket</option>
+              <option value="fraga">Fråga</option>
+            </select>
+          </label>
+
+          <button class="btn btn-primary" type="submit" data-track="lead_submit">Skicka</button>
+          <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="muted">© <span id="year"></span> Gröna Små (fejkcase)</p>
+      <a class="muted" href="#top" data-track="back_to_top">Till toppen ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
